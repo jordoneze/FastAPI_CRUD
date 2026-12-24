@@ -4,24 +4,24 @@ Este proyecto es el desarrollo de una API RestFUL utilizando FastAPI que permite
 ## Instalación y Configuración
 ### Clonar el repositorio
 
-'git clone https://github.com/jordoneze/FastAPI_CRUD'
+`git clone https://github.com/jordoneze/FastAPI_CRUD`
 
 ### Entrar a la carpeta
 
-'cd nombre_del_proyecto'
+`cd nombre_del_proyecto`
 
 ### Instalar las dependencias
 
-'pip install fastapi uvicorn sqlalchemy pymysql'
+`pip install fastapi uvicorn sqlalchemy pymysql`
 
 ### Crear la base de datos, ejecutando en MySQL:
 
-'CREATE DATABASE nombre_de_la_base;'
+`CREATE DATABASE nombre_de_la_base;`
 
 ### Crear un archivo .env a partir de env.example y remplazar usuario y contraseña adecuadamente.
 
 ### Ejecutar el proyecto con:
 
-'python3 -m uvicorn app.main:app --reload'
+`python3 -m uvicorn app.main:app --reload`
 
 La API estara disponible en: http://127.0.0.1:8000
