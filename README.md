@@ -36,4 +36,5 @@ Se recomienda realizar las pruebas en el siguiente orden:
 3. Actualizar producto
 4. Obtener producto por ID
 5. Eliminar producto
+
 Y si se han agregado productos previamente verificar que la id en la direccion es correcta respecto a las acciones de actualizar, obtener y eliminar.
