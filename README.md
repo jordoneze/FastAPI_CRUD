@@ -72,7 +72,7 @@ Como respuesta, se tiene:
 
 <img width="622" height="328" alt="image" src="https://github.com/user-attachments/assets/092eea15-98e5-4491-83cd-2a3966317519" />
 
-Si se presentan errores se tendra como respuesta un mensaje adecuadao segun el problema, por ejemplo:
+Si se presentan errores se tendra como respuesta un mensaje adecuado segun el problema, por ejemplo:
 
 <img width="516" height="196" alt="image" src="https://github.com/user-attachments/assets/827ba374-fd1f-448b-bb19-b05eba1417f5" />
 
