@@ -32,7 +32,7 @@ Como seccion principal se tiene:
 
 <img width="1831" height="621" alt="image" src="https://github.com/user-attachments/assets/c7db9f93-b02f-42d4-9a6e-41fe2333310c" />
 
-Al dar clic en POST - Add Product para agregar un producto:
+Al dar clic en POST - Add Product y dar la informacion necesaria se puede agregar un producto:
 
 <img width="1752" height="767" alt="image" src="https://github.com/user-attachments/assets/8a5be5c9-25f7-469d-9ee5-e51c377c3465" />
 
@@ -76,6 +76,9 @@ Si se presentan errores se tendra como respuesta un mensaje adecuadao segun el p
 
 <img width="516" height="196" alt="image" src="https://github.com/user-attachments/assets/827ba374-fd1f-448b-bb19-b05eba1417f5" />
 
+o por ejemplo, la validación mediante pydantic:
+
+<img width="596" height="360" alt="image" src="https://github.com/user-attachments/assets/3bd693d0-7038-4d6e-a423-b7f6b2763462" />
 
 ## Pruebas con Postman
 Se recomienda realizar las pruebas en el siguiente orden:
