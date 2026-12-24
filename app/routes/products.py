@@ -4,6 +4,7 @@ from app.schemas.product import *
 from sqlalchemy.orm import Session 
 from fastapi import APIRouter, Depends, status, HTTPException
 from typing import List
+from sqlalchemy.exc import SQLAlchemyError
 
 router = APIRouter()
 
@@ -90,7 +91,7 @@ def actualizar_producto(id: int, producto: reto2Entrada_Create, db: Session = De
                 detail="Producto no encontrado"
             )
 
-        existente = db.query(reto2).filter(reto2.nombre == producto.nombre, reto2.nombre != nombre).first()
+        existente = db.query(reto2).filter(reto2.nombre == producto.nombre, reto2.nombre != producto.nombre).first()
 
         if existente:
             raise HTTPException(

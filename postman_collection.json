@@ -7,7 +7,7 @@
   "variable": [
     {
         "key": "base_url",
-        "value": "http://127.0.0.0:8000"
+        "value": "http://127.0.0.1:8000"
     }
   ],
   "item":[
@@ -31,7 +31,12 @@
             "method":"POST",
             "body":{
                 "mode":"raw",
-                "raw":"{\n \"nombre\":\"Celular\",\n \"descrpcion\":\"Pro 5\",\n \"precio\":1000,\n \"stock\":5,\n \"categoria\": \"Tec\" \n}"
+                "raw":"{\n \"nombre\":\"Celular\",\n \"descripcion\":\"Pro 5\",\n \"precio\":1000,\n \"stock\":5,\n \"categoria\": \"Tec\" \n}",
+                "options": {
+                    "raw": {
+                        "language": "json"
+                    }
+                 }
             },
             "url":"{{base_url}}/productos"
         }
@@ -42,7 +47,12 @@
             "method":"PUT",
             "body":{
                 "mode":"raw",
-                "raw":"{\n \"nombre\":\"Celular\",\n \"descrpcion\":\"5\",\n \"precio\":1200,\n \"stock\":7,\n \"categoria\": \"Tec\" \n}"
+                "raw":"{\n \"nombre\":\"Celular\",\n \"descripcion\":\"5\",\n \"precio\":1200,\n \"stock\":7,\n \"categoria\": \"Tec\" \n}",
+                "options": {
+                    "raw": {
+                        "language": "json"
+                    }
+                 }
             },
             "url":"{{base_url}}/productos/1"
         }
@@ -50,7 +60,7 @@
     {
         "name":"Eliminar producto",
         "request":{
-            "method":"delete",
+            "method":"DELETE",
             "url":"{{base_url}}/productos/1"
         }
     }
