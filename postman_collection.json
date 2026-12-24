@@ -1,0 +1,58 @@
+{
+  "info": {
+    "name": "API RESTful - Inventario",
+    "description": "Colección para gestionar productos del inventario con FastAPI",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+        "key": "base_url",
+        "value": "http://127.0.0.0:8000"
+    }
+  ],
+  "item":[
+    {
+        "name":"Listar productos",
+        "request":{
+            "method": "GET",
+            "url":"{{base_url}}/productos"
+        }
+    },
+    {
+        "name":"Obtener producto por ID",
+        "request":{
+            "method": "GET",
+            "url":"{{base_url}}/productos/1"
+        }
+    },
+    {
+        "name":"Crear producto",
+        "request":{
+            "method":"POST",
+            "body":{
+                "mode":"raw",
+                "raw":"{\n \"nombre\":\"Celular\",\n \"descrpcion\":\"Pro 5\",\n \"precio\":1000,\n \"stock\":5,\n \"categoria\": \"Tec\" \n}"
+            },
+            "url":"{{base_url}}/productos"
+        }
+    },
+    {
+        "name":"Actualizar producto",
+        "request":{
+            "method":"PUT",
+            "body":{
+                "mode":"raw",
+                "raw":"{\n \"nombre\":\"Celular\",\n \"descrpcion\":\"5\",\n \"precio\":1200,\n \"stock\":7,\n \"categoria\": \"Tec\" \n}"
+            },
+            "url":"{{base_url}}/productos/1"
+        }
+    },
+    {
+        "name":"Eliminar producto",
+        "request":{
+            "method":"delete",
+            "url":"{{base_url}}/productos/1"
+        }
+    }
+  ]
+}
