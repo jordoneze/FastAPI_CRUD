@@ -13,8 +13,5 @@ app = FastAPI(title="API RESTful de Inventario", description="Gestión de produc
 app.include_router(router)
 
 @app.get("/")
-
-
-
 def main():
     return{"mensaje": "API de inventario funcionando"}
